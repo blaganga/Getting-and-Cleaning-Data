@@ -25,18 +25,152 @@ performing six different activities.
 5. STANDING
 6. LAYING
 
-## Variables
+## List of Variables
 
-Subject:
-Identifies the participant.
-Values range from 1 to 30.
+The final tidy dataset contains 68 variables:
 
-Activity:
-Describes the activity performed by the participant.
+- Subject: Identifier of the participant (1 to 30).
+- Activity: Descriptive name of the activity performed.
+- 66 measurement variables representing the average of
+  selected mean and standard deviation measurements.
 
-Measurement variables:
-66 numerical variables representing the averages
-of the original mean and standard deviation measurements.
+Each measurement variable is averaged for every unique
+combination of Subject and Activity.
+
+### Time Domain Measurements
+
+The following variables are derived from time-domain signals.
+
+#### Body Acceleration
+
+1. TimeBodyAccelerometerMeanX
+2. TimeBodyAccelerometerMeanY
+3. TimeBodyAccelerometerMeanZ
+4. TimeBodyAccelerometerStdX
+5. TimeBodyAccelerometerStdY
+6. TimeBodyAccelerometerStdZ
+
+These variables describe the mean and standard deviation
+of body acceleration along the X, Y, and Z axes.
+
+#### Gravity Acceleration
+
+7. TimeGravityAccelerometerMeanX
+8. TimeGravityAccelerometerMeanY
+9. TimeGravityAccelerometerMeanZ
+10. TimeGravityAccelerometerStdX
+11. TimeGravityAccelerometerStdY
+12. TimeGravityAccelerometerStdZ
+
+These variables describe gravity acceleration
+measurements along the three axes.
+
+#### Body Acceleration Jerk
+
+13. TimeBodyAccelerometerJerkMeanX
+14. TimeBodyAccelerometerJerkMeanY
+15. TimeBodyAccelerometerJerkMeanZ
+16. TimeBodyAccelerometerJerkStdX
+17. TimeBodyAccelerometerJerkStdY
+18. TimeBodyAccelerometerJerkStdZ
+
+These variables describe changes in body acceleration
+over time.
+
+#### Body Angular Velocity
+
+19. TimeBodyGyroscopeMeanX
+20. TimeBodyGyroscopeMeanY
+21. TimeBodyGyroscopeMeanZ
+22. TimeBodyGyroscopeStdX
+23. TimeBodyGyroscopeStdY
+24. TimeBodyGyroscopeStdZ
+
+These variables describe angular velocity
+measurements obtained from the gyroscope.
+
+#### Body Angular Velocity Jerk
+
+25. TimeBodyGyroscopeJerkMeanX
+26. TimeBodyGyroscopeJerkMeanY
+27. TimeBodyGyroscopeJerkMeanZ
+28. TimeBodyGyroscopeJerkStdX
+29. TimeBodyGyroscopeJerkStdY
+30. TimeBodyGyroscopeJerkStdZ
+
+These variables describe changes in angular velocity
+over time.
+
+### Time Domain Magnitude Measurements
+
+31. TimeBodyAccelerometerMagnitudeMean
+32. TimeBodyAccelerometerMagnitudeStd
+
+33. TimeGravityAccelerometerMagnitudeMean
+34. TimeGravityAccelerometerMagnitudeStd
+
+35. TimeBodyAccelerometerJerkMagnitudeMean
+36. TimeBodyAccelerometerJerkMagnitudeStd
+
+37. TimeBodyGyroscopeMagnitudeMean
+38. TimeBodyGyroscopeMagnitudeStd
+
+39. TimeBodyGyroscopeJerkMagnitudeMean
+40. TimeBodyGyroscopeJerkMagnitudeStd
+
+These variables describe the magnitude of
+three-dimensional acceleration and angular velocity
+signals in the time domain.
+
+### Frequency Domain Measurements
+
+The following variables are derived from
+frequency-domain signals obtained using the
+Fast Fourier Transform (FFT).
+
+#### Body Acceleration
+
+41. FrequencyBodyAccelerometerMeanX
+42. FrequencyBodyAccelerometerMeanY
+43. FrequencyBodyAccelerometerMeanZ
+44. FrequencyBodyAccelerometerStdX
+45. FrequencyBodyAccelerometerStdY
+46. FrequencyBodyAccelerometerStdZ
+
+#### Body Acceleration Jerk
+
+47. FrequencyBodyAccelerometerJerkMeanX
+48. FrequencyBodyAccelerometerJerkMeanY
+49. FrequencyBodyAccelerometerJerkMeanZ
+50. FrequencyBodyAccelerometerJerkStdX
+51. FrequencyBodyAccelerometerJerkStdY
+52. FrequencyBodyAccelerometerJerkStdZ
+
+#### Body Angular Velocity
+
+53. FrequencyBodyGyroscopeMeanX
+54. FrequencyBodyGyroscopeMeanY
+55. FrequencyBodyGyroscopeMeanZ
+56. FrequencyBodyGyroscopeStdX
+57. FrequencyBodyGyroscopeStdY
+58. FrequencyBodyGyroscopeStdZ
+
+### Frequency Domain Magnitude Measurements
+
+59. FrequencyBodyAccelerometerMagnitudeMean
+60. FrequencyBodyAccelerometerMagnitudeStd
+
+61. FrequencyBodyAccelerometerJerkMagnitudeMean
+62. FrequencyBodyAccelerometerJerkMagnitudeStd
+
+63. FrequencyBodyGyroscopeMagnitudeMean
+64. FrequencyBodyGyroscopeMagnitudeStd
+
+65. FrequencyBodyGyroscopeJerkMagnitudeMean
+66. FrequencyBodyGyroscopeJerkMagnitudeStd
+
+These variables describe the mean and standard deviation
+of frequency
 
 ## Variable Naming Conventions
 
