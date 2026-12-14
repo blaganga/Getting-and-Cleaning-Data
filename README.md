@@ -17,9 +17,7 @@ Using Smartphones dataset.
 
 ## Requirements
 
-- R
 - dplyr package
-- Internet connection for downloading the original dataset
 
 ## How to Run the Analysis
 
@@ -52,20 +50,7 @@ The script performs five main operations:
 
 ## Output
 
-The final tidy dataset contains:
-
-- 180 observations
-- 68 variables
-- 30 subjects
-- 6 activities
-- 66 averaged measurement variables
-
-Each observation corresponds to one subject
-performing one activity.
-
-## Reading the Output
-
-The output can be loaded into R using:
+The output (i.e. the final tidy dataset) can be loaded into R using:
 
 data <- read.table(
   "tidy_data.txt",
