@@ -10,9 +10,9 @@ Using Smartphones dataset.
 
 ## Repository Contents
 
-- run_analysis.R: R script used to clean and transform data.
-- tidy_data.txt: Final tidy dataset.
-- CodeBook.md: Description of variables and transformations.
+- run_analysis.R: R script used to clean, transform data and obtain the tidy dataset.
+- tidy_data.txt: Final tidy dataset obtained.
+- CodeBook.md: Description of variables, data, transformations or work performed to clean up the data 
 - README.md: Instructions and project documentation.
 
 ## Requirements
