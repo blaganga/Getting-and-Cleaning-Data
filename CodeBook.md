@@ -166,7 +166,10 @@ and Activity using arrange().
 The final tidy dataset was exported to a text file
 named tidy_data.txt using write.table().
 
-The output contains:
+
+## Final Dataset
+
+The final dataset, saved in "tidy_data.txt", contains:
 
 - 180 observations
 - 68 variables
@@ -176,17 +179,3 @@ The output contains:
 
 Each row represents a unique combination
 of subject and activity.
-
-## Final Dataset
-
-File: tidy_data.txt
-
-Observations: 180
-
-Variables: 68
-
-Each row represents one unique combination
-of subject and activity.
-
-The dataset contains no duplicate
-subject-activity combinations.
